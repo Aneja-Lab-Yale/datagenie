@@ -1,0 +1,14 @@
+name: datagenie
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pyqt=6
+  - pip:
+      - askui
+      - paddleocr
+      - pillow
+      - python-dotenv
+      - pynput==1.7.7
